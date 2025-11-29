@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UFT-8">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="Tp2.css">
+</head>
+<body>
+
+    <div id="contenedor">
+        <header id="arriba">
+            <h1 id="logo">Storani Lucia</h1>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#quien">Quien Soy</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!--Sección Home-->
+        <section id="home" class="home">
+            <div class="texto">
+            <h2>Hola, soy Luci Storani!</h2>
+            <p>Bienvenido a mi Portfolio. En este sitio podrás encontrar mi biografía, varios de mis trabajos, mis habilidades y mi contacto.</p>
+            </div>
+        </section>
+
+        <!--Sección Quien soy-->
+        <section id="quien" class="quien">
+            <div class="quientexto">
+                <h2>Quien soy</h2>
+                <p>Mi nombre es Lucía Storani y tengo 19 años. Vivo en Isla Verde, un pueblo de aproximadamente 5.000 habitantes, ubicado en el sudeste de la Provincia de Córdoba. Actualmente me encuentro cursando el cuarto cuatrimestre de la carrera de Diseño Gráfico en Escuela Da Vinci. Estoy trabajando como fotografia cubriendo eventos y como diseñadora de la municipalidad de mi localidad.</p>
+                <div class="imagen">
+                    <img src="Imagenes/Mi foto.jpg" alt="Mi foto">
+                </div>
+            </div>
+        </section>
+
+        <!--Sección Portfolio-->
+        <section id="portfolio" class="portfolio">
+            <h2>Portfolio</h2>
+            <div class="proyectos">
+                <div class="proyectos">
+                    <img src="Imagenes/Proyecto Vela.jpg" alt="Proyecto 1">
+                    <h5>Diseño de Packaging de Velas</h5>
+                </div>
+                <div class="proyectos">
+                    <img src="Imagenes/Proyecto Libro.jpg" alt="Proyecto 2">
+                    <h5>Diseño de Libro Tipografico</h5>
+                </div>
+                <div class="proyectos">
+                    <img src="Imagenes/Seccion Libro Tip.jpg" alt="Proyecto 3">
+                    <h5>Seccion de fotografia para un Libro</h5>
+                </div>
+                <div class="proyectos">
+                    <img src="Imagenes/Seccion P24.jpg" alt="Proyecto 4">
+                    <h5>Seccion de fotografia para la Promo 2024</h5>
+                </div>
+            </div>
+        </section>
+
+        <!--Sección Habilidades-->
+        <section id="habilidades" class="habilidades">
+            <h2>Habilidades</h2>
+            <div class="habilidades">
+                <div class="habilidad">
+                    <img src="Imagenes/Photoshop.png" alt="Icono 1">
+                    <h5>Photoshop</h5>
+                </div>
+                <div class="habilidades">
+                    <img src="Imagenes/Illustrator.png" alt="Icono 2">
+                    <h5>Illustrator</h5>
+                </div>
+                <div class="habilidad">
+                    <img src="Imagenes/InDesign.png" alt="Icono 3">
+                    <h5>InDesign</h5>
+                </div>
+                <div class="habilidad">
+                    <img src="Imagenes/After Effects.png" alt="Icono 4">
+                    <h5>After Effects</h5>
+                </div>
+                <div class="habilidad">
+                    <img src="Imagenes/Premiere Pro.png" alt="Icono 5">
+                    <h5>Premiere Pro</h5>
+                </div>
+                <div class="habilidad">
+                    <img src="Imagenes/Lightroom.png" alt="Icono 6">
+                    <h5>Lightroom</h5>
+                </div>
+            </div>
+        </section>
+
+        <!--Sección Contacto-->
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+            <div class="contacto-contenido">
+                <form action="mailto:luciaastorani@davinci.edu.ar" method="post">
+                    <label>Email:
+                     <input type="email" name="email">
+                    </label>
+
+                    <label>Nombre:
+                     <input type="nombre" name="nombre">
+                    </label>
+
+                    <label>Número:
+                     <input type="numero" name="numero">
+                    </label>
+
+                    <label>Ubicación:
+                     <input type="ubicacion" name="ubicacion">
+                    </label>
+
+                    <label>Comentarios:
+                     <textarea name="comentarios"></textarea>
+                    </label>
+
+                    <input type="submit" value="Enviar" class="enviar">
+                </form>
+                <div id="mapa">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53392.92582252036!2d-62.44315728613865!3d-33.238787459138514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95c918e308f81125%3A0x8e6d5bd78becb39a!2sIsla%20Verde%2C%20C%C3%B3rdoba!5e0!3m2!1ses!2sar!4v1733260143507!5m2!1ses!2sar" width="450" height="520" style="border:1px solid grey;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="info">
+                    <p><strong>Email</strong>luciastorani16@gmail.com</p>
+                    <p><strong>Dirección</strong>Isla Verde, Cordoba, Argentina</p>
+                    <p><strong>Telefono</strong>3468-15541492</p>
+                    <a href="https://www.instagram.com/luci_storani.dg" target="_blank"></a>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2024 SL - Todos los derechos reservados</p>
+            <div id="Boton">
+                <p>
+                    <a href="#arriba">Arriba</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
